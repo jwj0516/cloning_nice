@@ -1,0 +1,116 @@
+*{
+    padding: 0; margin: 0;
+}
+a{
+    text-decoration: none;
+}
+ul>li{
+    list-style: none;
+}
+
+header{
+    width: 100%; 
+    padding: 10px 0;
+    background-color: red;
+}
+header>div{
+    width: 1440px;
+    padding: 10px 0;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.gnb{
+    display: flex;
+    gap: 30px;
+    background-color: aquamarine;
+}
+.lnb{
+    display: flex;
+    gap: 20px;
+    background-color: yellow;
+}
+
+/* sec1 */
+.sec1{
+    width: 100%;
+    padding: 10px 0;
+    background-color: #ddd;
+    position: relative;
+}
+.sec_wrap{
+    width: 1440px; 
+    padding: 200px 0;
+    border: 1px solid red;
+    margin: 0 auto;
+}
+.sec_wrap>.text{
+    text-align: center;
+}
+.arrows{
+    /* ul의 위치를 가운데로 보내줌 */
+    position: absolute;
+    width: 1440px;
+    left: 50%; top:50%;
+    transform: translateX(-50%);
+    /* li를 좌우에 위치 하도록 함 */
+    display: flex;
+    justify-content: space-between;
+}
+.sec2{
+    width: 1440px;
+    padding: 10px 0;
+    margin: 0 auto;
+    background-color: aqua;
+    text-align: center;
+}
+.sec2>h2{
+    padding: 30px 0;
+}
+.arti{
+    width: 100%; 
+    padding: 200px 0;
+    background-color: darkcyan;
+    position: relative;
+}
+.arti li{
+    font-size: 36px;
+    font-weight: bold;
+    color: red;
+}
+.sec2>p{
+    padding: 30px 0;
+}
+
+.sec3{
+    width: 1440px; 
+    padding: 10px 0;
+    margin: 0 auto;
+    background-color: darkmagenta;
+    text-align: center;
+}
+.sec3>article{
+    width: 100%;
+    padding: 10px 0;
+    background-color: aliceblue;
+    display: flex;
+    gap: 30px;
+}
+.sec3 .box{
+    flex: 1;
+    padding: 30px 0;
+    background-color: #999;
+}
+.sec3 .icon{
+    width: 50px; height: 50px;
+    margin: 20px auto;
+    background-color: #ddd;
+}
+.sec3 h4{
+    text-align: center;
+    padding-top: 20px;
+}
+.sec3 p{
+    text-align: center;
+}
